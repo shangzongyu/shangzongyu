@@ -1,37 +1,32 @@
-<h1 align="center">👋 TomShine</h1>
+<h1 align="center">Hi, I'm TomShine</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=520&lines=Keep+building+useful+things;Systems+Tools+Backend;Coding+never+stops" alt="Typing SVG" />
+  <a href="https://shangzongyu.github.io">Blog</a> ·
+  <a href="https://github.com/shangzongyu?tab=repositories">Projects</a> ·
+  <a href="https://github.com/shangzongyu">GitHub</a>
 </p>
 
 <p align="center">
-  <b>Systems</b> · <b>Tools</b> · <b>AI</b> · <b>Agent</b> · <b>Backend</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=620&lines=Building+useful+systems+and+developer+tools;Exploring+AI+agents%2C+backend%2C+and+automation;Writing+notes+from+real+engineering+work" alt="Typing intro" />
 </p>
 
-<div align="center" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-  <img src="https://komarev.com/ghpvc/?username=shangzongyu&color=dd6b20&style=flat-square" alt="Profile views" />
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=apple,linux,c,cpp,rust,go,ts,py,lua,emacs,vim,neovim,vscode,md,redis,mysql,sqlite,postgres,nginx,fastapi,obsidian" alt="My Skills" />
-  </a>
-</div>
+I build backend systems, developer tools, and AI-agent workflows. I like small tools that remove friction, infrastructure that stays understandable, and engineering notes that are useful after the hype has cooled down.
 
----
+## Focus
 
-## 📊 GitHub Stats
+- Systems, backend services, and automation.
+- AI agents, coding workflows, and local-first tooling.
+- Practical writing about tools, engineering habits, and experiments.
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.shion.dev/api?username=shangzongyu&show_icons=true&hide_title=true&icon_color=dd6b20&text_color=2d3748&title_color=2f855a&bg_color=ffffff&border_color=e2e8f0" alt="GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=shangzongyu&layout=compact&text_color=2d3748&title_color=2f855a&bg_color=ffffff&border_color=e2e8f0" alt="Top Langs" />
+## Toolbox
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,rust,ts,py,c,cpp,lua,linux,apple,neovim,vim,vscode,redis,mysql,sqlite,postgres,nginx,fastapi,md" alt="Go, Rust, TypeScript, Python, C, C++, Lua, Linux, macOS, Neovim, Vim, VS Code, Redis, MySQL, SQLite, Postgres, Nginx, FastAPI, Markdown" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shangzongyu&ring=dd6b20&fire=dd6b20&currStreakLabel=2f855a&sideLabels=2d3748&dates=718096&border=e2e8f0" alt="GitHub Streak" width="460" />
-  <img src="./code.gif" alt="Coding GIF" width="360" />
-</p>
+## Writing
 
----
-
-## ✍️ Latest Posts
+I keep longer notes and tool write-ups on [shangzongyu.github.io](https://shangzongyu.github.io).
 
 <!-- BLOG-POST-LIST:START -->
 - [使用 Park 打包 DeepSeek Harness 为桌面端](https://shangzongyu.github.io/p/packaging-deepseek-harness-with-park/)
@@ -40,3 +35,18 @@
 - [Apple 相关](https://shangzongyu.github.io/p/apple-related/)
 - [工具推荐: 版本控制](https://shangzongyu.github.io/p/version-control/)
 <!-- BLOG-POST-LIST:END -->
+
+## GitHub
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=shangzongyu&color=dd6b20&style=flat-square" alt="Profile views" />
+</p>
+
+<p>
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=shangzongyu&show_icons=true&hide_title=true&icon_color=dd6b20&text_color=2d3748&title_color=2f855a&bg_color=ffffff&border_color=e2e8f0" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=shangzongyu&layout=compact&text_color=2d3748&title_color=2f855a&bg_color=ffffff&border_color=e2e8f0" alt="Top languages" />
+</p>
+
+<p>
+  <img src="./code.gif" alt="Coding animation" width="420" />
+</p>
