@@ -29,11 +29,11 @@ I build backend systems, developer tools, and AI-agent workflows. I like small t
 I keep longer notes and tool write-ups on [shangzongyu.github.io](https://shangzongyu.github.io).
 
 <!-- BLOG-POST-LIST:START -->
+- [在 2015 款 MacBook Pro 上安装 Omarchy 作为桌面环境](https://shangzongyu.github.io/p/omarchy-on-macbook-pro-2015/)
+- [2026 我使用的工具](https://shangzongyu.github.io/p/my-tools-2026/)
 - [使用 Park 打包 DeepSeek Harness 为桌面端](https://shangzongyu.github.io/p/packaging-deepseek-harness-with-park/)
 - [Google Gemini Nano Banana 生成图片的提示词](https://shangzongyu.github.io/p/gemini-nano-banana-prompts/)
 - [工具推荐: Diff Tools](https://shangzongyu.github.io/p/diff-tools/)
-- [Apple 相关](https://shangzongyu.github.io/p/apple-related/)
-- [工具推荐: 版本控制](https://shangzongyu.github.io/p/version-control/)
 <!-- BLOG-POST-LIST:END -->
 
 ## GitHub
