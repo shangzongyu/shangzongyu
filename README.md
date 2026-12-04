@@ -29,11 +29,11 @@ I build backend systems, developer tools, and AI-agent workflows. I like small t
 I keep longer notes and tool write-ups on [shangzongyu.github.io](https://shangzongyu.github.io).
 
 <!-- BLOG-POST-LIST:START -->
+- [我的美化清单](https://shangzongyu.github.io/p/beautify-tools/)
+- [工具推荐：Secretive，把 SSH 私钥留在 Mac 的安全隔区](https://shangzongyu.github.io/p/secretive/)
 - [工具推荐：音乐](https://shangzongyu.github.io/p/music-tools/)
 - [在 2015 款 MacBook Pro 上安装 Omarchy 作为桌面环境](https://shangzongyu.github.io/p/omarchy-on-macbook-pro-2015/)
 - [我的 Hugo 博客工作流：从 Typora 写作到 GitHub Pages 发布](https://shangzongyu.github.io/p/my-hugo-blog/)
-- [工具推荐：T3 Code](https://shangzongyu.github.io/p/%E5%B7%A5%E5%85%B7%E6%8E%A8%E8%8D%90t3-code/)
-- [2026 我使用的工具：终端里的系统监控](https://shangzongyu.github.io/p/terminal-system-monitors/)
 <!-- BLOG-POST-LIST:END -->
 
 ## GitHub
